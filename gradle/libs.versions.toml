@@ -32,6 +32,7 @@ lifecycle-viewmodel-compose = {module = "androidx.lifecycle:lifecycle-viewmodel-
 lifecycle-runtime-compose = {module = "androidx.lifecycle:lifecyle-runtime-compose", version = "2.9.3"}
 navigation-compose = {module = "androidx.navigation:navigation-compose",version = "2.9.3"}
 retrofit-serialization = {module = "com.jakeharton.retrofit:retrofit2-kotlinx-serialization-converter",version.ref = "retrofit-serialization"}
+kotlinx-serialization-json = {module = "org.jetbrains.kotlin:kotlinx-serialization-json",version.ref = "serialization"}
 
 
 [plugins]
