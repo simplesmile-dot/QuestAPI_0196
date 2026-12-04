@@ -13,6 +13,7 @@ import com.example.app9.uicontroller.route.DestinasiEdit
 import com.example.app9.uicontroller.route.DestinasiEntry
 import com.example.app9.uicontroller.route.DestinasiHome
 import com.example.app9.view.DetailSiswaScreen
+import com.example.app9.view.EditSiswaScreen
 import com.example.app9.view.EntrySiswaScreen
 import com.example.app9.view.HomeScreen
 
