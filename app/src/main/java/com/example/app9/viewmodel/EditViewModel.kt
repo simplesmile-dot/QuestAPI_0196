@@ -6,10 +6,10 @@ import androidx.compose.runtime.setValue
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.app9.modeldata.DetailSiswa
-import com.example.app9.modeldata.UIStateSiswa
-import com.example.app9.modeldata.toDataSiswa
-import com.example.app9.modeldata.toUiStateSiswa
+import com.example.app9.viewmodel.DetailSiswa
+import com.example.app9.viewmodel.UIStateSiswa
+import com.example.app9.viewmodel.toDataSiswa
+import com.example.app9.viewmodel.toUiStateSiswa
 import com.example.app9.repositori.RepositoryDataSiswa
 import com.example.app9.uicontroller.route.DestinasiDetail
 import kotlinx.coroutines.launch
