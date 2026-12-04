@@ -8,6 +8,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
+import com.example.app9.uicontroller.route.DestinasiDetail
 import com.example.app9.uicontroller.route.DestinasiEntry
 import com.example.app9.uicontroller.route.DestinasiHome
 import com.example.app9.view.EntrySiswaScreen
